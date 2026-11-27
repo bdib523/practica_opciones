@@ -1,0 +1,10 @@
+   1321 systemd
+   1324 (sd-pam)
+   1339 bash
+  14663 dbus-broker-lau
+  14664 dbus-broker
+  14672 git
+  17367 tailscaled
+  17374 bash
+  17873 procesos.sh
+  17875 ps
